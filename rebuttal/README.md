@@ -8,11 +8,11 @@ set `SG_ROOT` to the checkout before running a script.
 
 | Path | Content |
 |---|---|
-| `depthopt/extractDigits.cpp` | Composed evaluator in which the giant steps are combined by the binary recursion of Algorithm 2. The recursion is enabled by `HELIB_COMPOSED_DEPTHOPT=1`; without the flag the file evaluates as in the submission (Horner chain). |
+| `depthopt/extractDigits.cpp` | Composed evaluator with the optimized evaluation of the inner polynomial: the giant steps are combined by binary recursion. It is enabled by `HELIB_COMPOSED_DEPTHOPT=1`; without the flag the file evaluates as in the submission (Horner chain). |
 | `depthopt/depthopt_extractDigits.patch` | The same change as a patch against `ours/src/extractDigits.cpp`. |
 | `bench/bench_m16.cpp`, `bench/CMakeLists.txt` | Stage-level harness: coset, the decomposition f = a(X) prod h_i + g with a sparse g, and the shifted cosets at r = 1, 2, on the same ring, key and ciphertexts. |
 | `bench/run_rebuttal*.sh` | Queues of the stage-level harness. |
-| `bench/run_depthopt*.sh` | End-to-end thin bootstrapping with the submitted and the corrected evaluation (one binary, flag off/on). |
+| `bench/run_depthopt*.sh` | End-to-end thin bootstrapping with the submitted and the optimized evaluation (one binary, flag off/on). |
 | `scripts/` | Scripts that turn the logs into the tables of the supplement, and the offline censuses. |
 | `logs/` | Raw logs. |
 
@@ -31,7 +31,7 @@ set `SG_ROOT` to the checkout before running a script.
 
 `set{idx}_p{p}_h{h}_{MODE}_{tag}.log`, where `MODE` is `BASELINE`, `ORDER4`, `ORDER6`, `ORDER4_COMPOSED` or
 `ORDER6_COMPOSED`, and `tag` is `ref` (baseline and scalar filter), `opt0` (composed, submitted evaluation) or
-`opt1` (composed, corrected evaluation). Every run is a complete thin bootstrapping and ends with HElib's
+`opt1` (composed, optimized evaluation). Every run is a complete thin bootstrapping and ends with HElib's
 all-slot check (`everything ok`).
 
     python3 scripts/depthopt_table22.py logs/e2e_depthopt
@@ -40,7 +40,7 @@ prints, per ring, the extraction bits, the remaining capacity, the total time an
 the baseline. For sets 3, 4, 32 and 33 the baseline and the scalar filter are the re-runs in `logs/e2e/`;
 `scripts/depthopt_table.py` combines the two.
 
-## Build of the corrected evaluator
+## Build of the optimized evaluator
 
 Apply `ours/apply_all.sh` as described in `ours/README.md`, then replace `src/extractDigits.cpp` by
 `depthopt/extractDigits.cpp` (or apply the patch) and rebuild HElib and `ours/fatboot-driver`.
