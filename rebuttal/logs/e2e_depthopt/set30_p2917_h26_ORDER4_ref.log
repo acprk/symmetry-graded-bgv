@@ -1,0 +1,149 @@
+########## SET 30 p=2917 m=53983 d=4 :: ORDER4 :: aux=54 :: reference :: h=26 :: 2026-12-05 02:28:35 ##########
+chosen idx = 30
+encapHwt = 26
+t for new bts is -1
+new bts ? 1
+new ks ? 1
+thick bts ?0
+repeat times = 1
+force bsgs = 0
+force hoist = 0
+*** GTestFatboot: p=2917, r=1, bits=856, t=0, c=3, m=53983 mvec=[1459 37], gens=[33560 7296], ords=[1458 9]
+Computing key-independent tables...using HELIB_EXPLICIT_AUX=54
+
+t = -1
+bound on I = 23.722958
+log2(aux) = 5.754888
+log2(beta) = 26.093477
+log2(qks) >= 34.545040, final log2(qks) = 34.545108
+log2(R) >= 27.005408, final log2(R) = 27.009084
+INFO: total bits = 1153.03, security level = 129.163deg of poly for non-power-of-p aux is 2399
+security=129.163
+# small primes = 6
+# ctxt primes = 15
+# bits in ctxt primes = 869
+# special primes = 5
+# bits in special primes = 284
+scale=10
+ done in 1229.9 seconds
+  e=0, e'=0, t=26
+  m = 53983, p = 2917, phi(m) = 52488
+  ord(p) = 4
+  normBnd = 1.62016
+  polyNormBnd = 4.47838
+  factors = [37 1459]
+  generator 33560 has order (== Z_m^*) of 1458
+  generator 7296 has order (== Z_m^*) of 9
+r = 1
+nslots = 13122
+hwt = 120
+ctxtPrimes = [6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+specialPrimes = [25,26,27,28,29]
+number of bits = 1154
+
+security level = 129.163
+Generating keys, Keys generated. Now genRecryptData...
+computing key-dependent tables...Sparse boot key hwt = 26
+genRecryptData done. recryptKeyID=1
+lcAksBsgs=0 lcAksDelayed=0
+Post-key setup done.
+ done in 39.3546 seconds
+Encrypt succeeded.
+WARNING: KS-noise-ratio = 1.00102 > 1
+WARNING: KS-noise-ratio = 1.02363 > 1
+WARNING: KS-noise-ratio = 7.80272 > 1
+HELIB_AUX_ORDER4_EVAL enabled: order=4, deg(P)=2399, terms(P)=601, deg(Q)=599, terms(Q)=600
+time for linear1 = 12.460121, linear2 = 99.065952, extract = 70.546524, total = 184.011418
+bits for linear1 = 48.485123, linear2 = 52.108006, extract = 373.474676, min cap = 8.451631, after cap = 398.813393, after prod = 824.396075
+cap / time = 1.857910
+
+### summary over 1 test
+time for linear1 = 12.460121, linear2 = 99.065952, extract = 70.546524, total = 184.011418
+bits for linear1 = 48.485123, linear2 = 52.108006, extract = 373.474676, min cap = 8.451631, after cap = 398.813393, after prod = 824.396075
+cap / time = 1.857910
+
+
+### bts finished, everything ok ###
+
+  AAA_bootKeySwitch: 53.7697 / 1 = 53.7697   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:1968]
+  AAA_coeffToSlot: 46.8643 / 1 = 46.8643   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:2396]
+  AAA_embeddingLargest: 1.25242 / 442 = 0.00283352   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/norms.cpp:250]
+  AAA_embeddingLargest_x2: 0.795269 / 266 = 0.00298973   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/norms.cpp:423]
+  AAA_extractDigitsThin: 70.5456 / 1 = 70.5456   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:2449]
+  AAA_modDownEnbeddings: 0.875188 / 266 = 0.00329018   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:506]
+  AAA_slotToCoeff: 12.46 / 1 = 12.46   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:1954]
+  BasicAutomorphPrecon: 3.11358 / 8 = 0.389197   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/matmul.cpp:69]
+  BluesteinFFT: 68.7222 / 16890 = 0.00406881   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/bluestein.cpp:141]
+  Decrypt: 0.475679 / 1 = 0.475679   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/keys.cpp:1350]
+  DoubleCRT: 32.6185 / 570 = 0.0572254   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:718]
+  FFT: 49.4117 / 11668 = 0.0042348   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:479]
+  FFT: 60.2848 / 972 = 0.0620214   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:70]
+  FFT: 60.2781 / 11668 = 0.0051661   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:448]
+  FFT_aux: 49.403 / 11668 = 0.00423406   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:360]
+  FFT_remainder: 10.8591 / 11668 = 0.000930677   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:455]
+  KS_loop: 14.1903 / 726 = 0.0195458   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:219]
+  KS_loop_1: 2.56743 / 726 = 0.00353641   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:227]
+  KS_loop_2: 1.57092 / 726 = 0.00216381   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:231]
+  KS_loop_3: 2.63912 / 726 = 0.00363515   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:236]
+  KS_loop_4: 0.787488 / 726 = 0.00108469   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:240]
+  NORM_VAL: 2.2221 / 403 = 0.00551389   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:541]
+  addConstant: 0.11587 / 30 = 0.00386233   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:2197]
+  addCtxt: 14.3472 / 5122 = 0.00280109   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:1458]
+  addPart: 3.09118 / 1826 = 0.00169287   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:905]
+  addPrimes: 45.9424 / 404 = 0.113719   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:625]
+  addPrimes_5: 48.8957 / 403 = 0.121329   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:518]
+  automorph: 9.13028 / 150 = 0.0608685   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/matmul.cpp:117]
+  automorph: 0.316969 / 111 = 0.00285558   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:2489]
+  breakIntoDigits: 49.1343 / 162 = 0.303298   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:481]
+  decode: 20.8328 / 1 = 20.8328   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/EncryptedArray.cpp:375]
+  do_mul: 28.2767 / 10481 = 0.0026979   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:280]
+  extractDigitsThin: 70.5456 / 1 = 70.5456   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:1597]
+  iFFT: 33.63 / 5222 = 0.00644007   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:488]
+  iFFT_division: 11.2818 / 5222 = 0.00216043   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/CModulus.cpp:570]
+  keySwitchPart: 54.0986 / 155 = 0.349023   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:836]
+  modDownToSet: 70.5327 / 387 = 0.182255   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:409]
+  mul_MatMul1DExec: 109.673 / 6 = 18.2788   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/matmul.cpp:975]
+  multByConstant: 22.6205 / 4402 = 0.00513869   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:1884]
+  multByConstant: 0.07934 / 1 = 0.07934   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:1910]
+  multLowLvl: 31.3242 / 56 = 0.559361   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:1733]
+  multiplyBy: 28.9899 / 27 = 1.0737   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:1809]
+  privateAssign: 1.95445 / 942 = 0.00207478   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:329]
+  randomize: 5.81174 / 726 = 0.00800515   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:1318]
+  randomize_stream: 3.25022 / 3184085 = 1.02077e-06   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:1348]
+  reLinearize: 66.8225 / 306 = 0.218374   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:736]
+  smartAutomorph: 38.6243 / 111 = 0.347966   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/Ctxt.cpp:2514]
+  thinReCrypt: 184.014 / 1 = 184.014   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/recryption.cpp:1872]
+  toPoly: 47.2248 / 973 = 0.0485352   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:985]
+  toPoly_CRT: 9.2049 / 973 = 0.00946032   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:1052]
+  toPoly_FFT: 37.2653 / 973 = 0.0382994   [<ROOT>/rebuttal_ec27/depthopt/HElib-patched/src/DoubleCRT.cpp:1030]
+  rusage.ru_maxrss=39478044
+||||| stats |||||
+KS-noise-ratio ave=0.0648904 max=7.80272
+KS-noise-ratio-hoist ave=126645 max=1.01316e+06
+break-into-digits-ratio ave=0.325015 max=0.397975
+excess-ctxtPrimes ave=12.5579 max=12.5579
+excess-specialPrimes ave=2.08845 max=2.08845
+mod-switch-added-noise ave=0.324556 max=0.413847
+ptxt_rat_sk ave=0.00805903 max=0.00805903
+ptxt_rat_sk ave=0.328544 max=0.328544
+raw-mod-switch-noise ave=0.314659 max=0.314659
+window1-nchoices ave=4.75 max=6
+window1-out ave=0 max=0
+window2-nchoices ave=5 max=9
+window2-out ave=0 max=0
+||||| stats |||||
+KS-noise-ratio ave=0.0648904 max=7.80272
+KS-noise-ratio-hoist ave=126645 max=1.01316e+06
+break-into-digits-ratio ave=0.325015 max=0.397975
+excess-ctxtPrimes ave=12.5579 max=12.5579
+excess-specialPrimes ave=2.08845 max=2.08845
+mod-switch-added-noise ave=0.324556 max=0.413847
+ptxt_rat_sk ave=0.00805903 max=0.00805903
+ptxt_rat_sk ave=0.328544 max=0.328544
+raw-mod-switch-noise ave=0.314659 max=0.314659
+window1-nchoices ave=4.75 max=6
+window1-out ave=0 max=0
+window2-nchoices ave=5 max=9
+window2-out ave=0 max=0
+WALL=1478.00 s MAXRSS=39478044 kB
+exit=0 (ORDER4 reference)

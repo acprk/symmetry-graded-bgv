@@ -1,0 +1,138 @@
+--- a/src/extractDigits.cpp
++++ b/src/extractDigits.cpp
+@@ -18,6 +18,8 @@
+ #include <algorithm>
+ #include <NTL/ZZ.h>
+ #include <NTL/ZZ_p.h>
++#include <cstdio>
++#include <functional>
+ #include <helib/EncryptedArray.h>
+ #include <helib/polyEval.h>
+ #include <helib/debugging.h>
+@@ -593,6 +595,32 @@
+     }
+     return part;
+   };
++  // HELIB_COMPOSED_DEPTHOPT=1: combine the nb blocks by binary splitting over the giant powers
++  // y^(2^t), y = X^kap, instead of the Horner chain below. Depth log2(kap) + log2(nb) + O(1)
++  // instead of log2(kap) + nb - 1, at about log2(nb) extra squarings.
++  {
++    const char* e = getenv("HELIB_COMPOSED_DEPTHOPT");
++    if (e && atol(e) != 0 && nb > 1) {
++      std::vector<Ctxt> ypow;
++      ypow.push_back(baby[kap]);
++      while ((1L << ypow.size()) < nb) {
++        Ctxt t = ypow.back(); t.square(); t.reLinearize(); ypow.push_back(t);
++      }
++      std::function<Ctxt(long, long)> rec = [&](long lo, long n) -> Ctxt {
++        if (n == 1) return block(lo);
++        long t = 0; while ((1L << (t + 1)) < n) t++;      // largest 2^t < n
++        long h = 1L << t;
++        Ctxt left = rec(lo, h);
++        Ctxt right = rec(lo + h, n - h);
++        right.multiplyBy(ypow[t]); right.reLinearize();
++        left += right;
++        return left;
++      };
++      std::cout << "HELIB_COMPOSED_DEPTHOPT active: degC=" << k << " kap=" << kap
++                << " blocks=" << nb << " giant powers=" << ypow.size() << "\n";
++      return rec(0, nb);
++    }
++  }
+   Ctxt acc = block(nb - 1);
+   for (long blk = nb - 2; blk >= 0; blk--) {
+     acc.multiplyBy(baby[kap]); acc.reLinearize();
+@@ -681,7 +709,7 @@
+       NTL::ZZX enc; ea.encode(enc, sv); P.ck.push_back(enc);
+     }
+     P.ok = true; P.cmul = c; P.nprime = ntar; P.degC = ntar / d;
+-    P.sgn = (ntar % 2 == 0) ? 1 : -1;
++    P.sgn = 1; // Orb_d(C) equals the monic F exactly; no parity sign (verified in Sage, p=4423, d=3)
+     std::cout << "HELIB_COMPOSED_EVAL: norm form c=" << c << " degC=" << P.degC
+               << " (search " << NTL::GetTime() - t0 << "s)\n";
+     break;
+@@ -713,6 +741,10 @@
+   const long u = ord - 1;   // P = c1*X + X^u * Q(X^ord)
+   q = NTL::ZZX::zero();
+   linearCoeff = NTL::ZZ::zero();
++  if (ord == 1) {           // norm-map-only arm: no folding, Q = P, no separate linear term
++    q = poly; q.normalize();
++    return NTL::deg(q) >= 0;
++  }
+ 
+   for (long i = 0; i <= NTL::deg(poly); i++) {
+     const NTL::ZZ& c = NTL::coeff(poly, i);
+@@ -777,7 +809,7 @@
+     Ctxt orb = composedOrbitProduct(acc, P.d);
+     if (P.sgn < 0) orb.negate();
+     orb.multByConstant(NTL::to_ZZ(P.cmul));
+-    orb.multiplyBy(x3); orb.reLinearize();
++    if (u > 0) { orb.multiplyBy(x3); orb.reLinearize(); }
+     if (!NTL::IsZero(linearCoeff)) {
+       Ctxt linear = x; linear.multByConstant(linearCoeff); orb += linear;
+     }
+@@ -800,8 +832,7 @@
+     qVec.SetLength(1);
+     qVec[0] = q;
+     polyEvalNew(qRet, qVec, x4);
+-    qEval.multiplyBy(x3);
+-    qEval.reLinearize();
++    if (u > 0) { qEval.multiplyBy(x3); qEval.reLinearize(); }
+   } else {
+     qEval.clear();
+   }
+@@ -945,6 +976,39 @@
+     // digit
+     digits.resize(1, tmp);
+     const NTL::Vec<NTL::ZZX>& extractPolys = context.getExtractPolys();
++    // ---- HELIB_DUMP_DIGITS: record the digit pairs (eta,lambda) actually entering P_A ----
++    if (const char* dumpPath = getenv("HELIB_DUMP_DIGITS")) {
++      if (dbgKey) {
++        long p = context.getP();
++        long aux = context.getAux();
++        long B = (long)ceil(context.boundForRecryption());
++        long p2e = c.getPtxtSpace();
++        auto ea = context.getRcData().ea;
++        std::vector<NTL::ZZX> slots;
++        ea->decrypt(c, *dbgKey, slots);
++        FILE* fo = fopen(dumpPath, "a");
++        if (fo) {
++          fprintf(fo, "# p=%ld aux=%ld B=%ld ptxtSpace=%ld nslots=%ld\n", p, aux, B,
++                  p2e, (long)slots.size());
++          for (size_t i = 0; i < slots.size(); i++) {
++            long v = NTL::deg(slots[i]) < 0 ? 0L : NTL::rem(slots[i][0], p2e);
++            long x = ((v % p) + p) % p;                // residue entering the aux-radix map
++            // enumerate representations x = eta*aux + lambda with |eta|,|lambda| <= 3B
++            long cnt = 0;
++            fprintf(fo, "%ld", x);
++            for (long eta = -3 * B; eta <= 3 * B; eta++) {
++              long lam = balRem(((x - (eta % p) * (aux % p)) % p + p) % p, p);
++              if (labs(lam) <= 3 * B) { fprintf(fo, " %ld,%ld", eta, lam); cnt++; }
++            }
++            if (!cnt) fprintf(fo, " NONE");
++            fprintf(fo, "\n");
++          }
++          fclose(fo);
++        }
++      } else {
++        std::cout << "HELIB_DUMP_DIGITS: no debug key, skipping dump\n";
++      }
++    }
+     if (!(envFlagEnabled("HELIB_AUX_ORDER4_EVAL") &&
+           extractPolys.length() == 1 &&
+           polyEvalOrderFourCleaner(digits[0], extractPolys[0], c))) {
+@@ -1214,6 +1278,14 @@
+           std::cout << "HELIB_ORDER6: unavailable at p=" << p
+                     << "; falling back to the order-four path\n"; }
+       if (!a6) compute_prime_aux_poly(extractPolys[0], p, r, bnd, aux);
++      { const char* fo = getenv("HELIB_FILTER_ORDER");
++        if (envFlagEnabled("HELIB_AUX_ORDER4_EVAL") && fo && atol(fo) == 1) {
++          // Galois norm map applied to the unfiltered bounded-support polynomial
++          // (the (1,d) corner of the grading; the route of Okada et al. / Zhao et al.)
++          g_filterOrder = 1; g_foldSupport.clear();
++          std::cout << "HELIB_NORMONLY: order=1, norm map on the unfiltered P_A, deg(P)="
++                    << NTL::deg(extractPolys[0]) << "\n";
++        } }
+       if (envFlagEnabled("HELIB_COMPOSED_EVAL"))
+         buildComposedPlan(extractPolys[0], p, bnd, aux,
+                           getOrdP(), getEA());

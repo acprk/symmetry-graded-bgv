@@ -1,0 +1,25 @@
+
+########## G3-r1-corr :: m=45193 p=8191 A=8101 B=17 sup=hex ordr=1 bits=1500 shift=100 :: 2026-12-03 18:35:09
+INFO: total bits = 2017.42, security level = 63.4557context m=45193 p=8191 d=14 nslots=3150  filter r=1  A=8101  B=17  shift=100  setup=69.5s
+hexagon B=17 |S_A|=919 A-stable injective
+shift used: 100
+generic (r=1): constant shift=100
+order-1 filter: c1=0 n=919 degQ=917  roots of Q on the folded support=0
+coset: n=919 padded to n'=924 (d=14)
+coset: c=653 after 653 trials, 370.35s, IRREDUCIBLE, 1 F_p-factor(s), deg C=66, plain-check sign=1
+
+RESULT r=1 degEval=917 |S|=919 d=14
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 14.1681 > 1
+WARNING: KS-noise-ratio = 8.59939 > 1
+RESULT     31    83.081      59      1077 CORRECT  0
+WARNING: KS-noise-ratio = 15.8489 > 1
+ORBIT       6    23.112      20       590 CORRECT  5
+WARNING: KS-noise-ratio = 15.0011 > 1
+WARNING: KS-noise-ratio = 13.4968 > 1
+ORBIT       9    24.217      20       513 CORRECT  5
+WARNING: KS-noise-ratio = 1.10298 > 1
+ORBIT      12    25.183      21       444 CORRECT  5
+=== m16 done ===
+exit=0 (G3-r1-corr)
+ALL DONE 2026-12-03 18:46:12

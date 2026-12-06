@@ -1,0 +1,80 @@
+
+########## G1-setV :: m=50731 p=65537 A=256 B=17 sup=box ordr=4 bits=1500  :: 2026-12-01 10:21:13
+INFO: total bits = 2008.79, security level = 75.2464context m=50731 p=65537 d=18 nslots=2784  filter r=4  A=256  B=17  shift=0  setup=112.0s
+box B=17 |S_A|=1225 A-stable injective
+order-4 filter: c1=32769 n=306 degQ=305  roots of Q on the folded support=0
+coset: n=306 padded to n'=306 (d=18)
+coset: c=99 after 99 trials, 25.03s, IRREDUCIBLE, 1 F_p-factor(s), deg C=17, plain-check sign=1
+corrN: found at trial 384, 60.56s, 1 F_p-factor(s), deg C=17, |supp g|=10, plain-check sign=1
+corrA: found at trial 839, 74.22s, k=16, deg a=17, 1 norm factor(s), |supp g|=10, plain-check sign=1
+
+RESULT r=4 degEval=305 |S|=1225 d=18
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 24448.9 > 1
+WARNING: KS-noise-ratio = 4328.11 > 1
+WARNING: KS-noise-ratio = 6771.55 > 1
+WARNING: KS-noise-ratio = 9320.49 > 1
+WARNING: KS-noise-ratio = 5480.49 > 1
+WARNING: KS-noise-ratio = 5086.4 > 1
+WARNING: KS-noise-ratio = 6.47514 > 1
+WARNING: KS-noise-ratio = 6492.01 > 1
+terminate called after throwing an instance of 'helib::LogicError'
+  what():  Decrypting with too much noise
+timeout: the monitored command dumped core
+exit=134 (G1-setV)
+
+########## G1-setIV :: m=45193 p=8191 A=8101 B=17 sup=boxcl ordr=6 bits=1500  :: 2026-12-01 10:27:37
+INFO: total bits = 2017.42, security level = 63.4557context m=45193 p=8191 d=14 nslots=3150  filter r=6  A=8101  B=17  shift=0  setup=72.8s
+box-closure B=17 |S_A|=1837 A-stable injective
+order-6 filter: c1=5431 n=306 degQ=305  roots of Q on the folded support=0
+coset: n=306 padded to n'=308 (d=14)
+coset: c=134 after 134 trials, 18.82s, IRREDUCIBLE, 1 F_p-factor(s), deg C=22, plain-check sign=1
+corrN: found at trial 832, 82.23s, 2 F_p-factor(s), deg C=22, |supp g|=10, plain-check sign=1
+corrA: found at trial 160, 14.36s, k=21, deg a=11, 1 norm factor(s), |supp g|=10, plain-check sign=1
+
+RESULT r=6 degEval=305 |S|=1837 d=14
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 1.91859 > 1
+WARNING: KS-noise-ratio = 8.39485 > 1
+WARNING: KS-noise-ratio = 8.5435 > 1
+terminate called after throwing an instance of 'helib::LogicError'
+  what():  Decrypting with too much noise
+timeout: the monitored command dumped core
+exit=134 (G1-setIV)
+
+########## G2-r2-shift :: m=45193 p=8191 A=8101 B=17 sup=hex ordr=2 bits=1500 corr=0 shift=2 :: 2026-12-01 10:32:08
+INFO: total bits = 2017.42, security level = 63.4557context m=45193 p=8191 d=14 nslots=3150  filter r=2  A=8101  B=17  shift=2  setup=71.2s
+hexagon B=17 |S_A|=919 A-stable injective
+shift used: 2
+order-2 filter: c1=2 n=459 degQ=458  roots of Q on the folded support=0
+coset: n=459 padded to n'=462 (d=14)
+coset: c=116 after 116 trials, 30.91s, IRREDUCIBLE, 1 F_p-factor(s), deg C=33, plain-check sign=1
+
+RESULT r=2 degEval=458 |S|=919 d=14
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 14.1376 > 1
+WARNING: KS-noise-ratio = 8.12481 > 1
+WARNING: KS-noise-ratio = 9.51895 > 1
+terminate called after throwing an instance of 'helib::LogicError'
+  what():  Decrypting with too much noise
+timeout: the monitored command dumped core
+exit=134 (G2-r2-shift)
+
+########## G2-r6 :: m=45193 p=8191 A=8101 B=17 sup=hex ordr=6 bits=1500 corr=0 :: 2026-12-01 10:35:25
+INFO: total bits = 2017.42, security level = 63.4557context m=45193 p=8191 d=14 nslots=3150  filter r=6  A=8101  B=17  shift=0  setup=70.8s
+hexagon B=17 |S_A|=919 A-stable injective
+order-6 filter: c1=5431 n=153 degQ=152  roots of Q on the folded support=0
+coset: n=153 padded to n'=154 (d=14)
+coset: c=185 after 185 trials, 8.06s, IRREDUCIBLE, 1 F_p-factor(s), deg C=11, plain-check sign=1
+
+RESULT r=6 degEval=152 |S|=919 d=14
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 14.3381 > 1
+WARNING: KS-noise-ratio = 8.9382 > 1
+WARNING: KS-noise-ratio = 9.92493 > 1
+terminate called after throwing an instance of 'helib::LogicError'
+  what():  Decrypting with too much noise
+timeout: the monitored command dumped core
+exit=134 (G2-r6)
+
+########## G1-80B :: m=50731 p=2521 A=71 B=17 sup=box ordr=4 bits=1500  :: 2026-12-01 10:37:40

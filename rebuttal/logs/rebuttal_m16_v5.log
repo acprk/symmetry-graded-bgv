@@ -1,0 +1,182 @@
+
+########## G1-80B-pass2 :: m=50731 p=2521 A=71 B=17 sup=box ordr=4 bits=1500 seed=2 :: 2026-12-03 23:05:55
+INFO: total bits = 2017.44, security level = 74.836context m=50731 p=2521 d=18 nslots=2784  filter r=4  A=71  B=17  shift=0  setup=87.5s
+box B=17 |S_A|=1225 A-stable injective
+order-4 filter: c1=1261 n=306 degQ=305  roots of Q on the folded support=0
+coset: n=306 padded to n'=306 (d=18)
+coset: c=58 after 58 trials, 12.41s, IRREDUCIBLE, 1 F_p-factor(s), deg C=17, plain-check sign=1
+corrN0: found at trial 224, 26.20s, 1 F_p-factor(s), deg C=17, |supp g|=1, plain-check sign=1
+corrN : found at trial 75, 13.95s, 1 F_p-factor(s), deg C=17, |supp g|=10, plain-check sign=1
+corrA0: found at trial 8, 7.09s, k=16, deg a=17, 1 norm factor(s), |supp g|=1, plain-check sign=1
+corrA : found at trial 287, 21.36s, k=16, deg a=17, 1 norm factor(s), |supp g|=10, plain-check sign=1
+
+RESULT r=4 degEval=305 |S|=1225 d=18
+ARM     kappa    time_s   mults  cap_used verify   autos
+RESULT     18    46.498      37       724 CORRECT  0
+WARNING: KS-noise-ratio = 17.1137 > 1
+ORBIT       6    19.047      16       397 CORRECT  5
+WARNING: KS-noise-ratio = 14.9335 > 1
+CORRN0      6    18.990      16       397 CORRECT  5
+WARNING: KS-noise-ratio = 15.4075 > 1
+WARNING: KS-noise-ratio = 17.3536 > 1
+CORRN       6    24.621      22       397 CORRECT  5
+WARNING: KS-noise-ratio = 27.8397 > 1
+CORRA0      6    22.811      19       427 CORRECT  5
+WARNING: KS-noise-ratio = 32.1859 > 1
+WARNING: KS-noise-ratio = 17.3536 > 1
+CORRA       6    28.221      25       427 CORRECT  5
+=== m16 done ===
+exit=0 (G1-80B-pass2)
+
+########## G1-80C-pass2 :: m=45193 p=13457 A=116 B=17 sup=box ordr=4 bits=1500 seed=2 :: 2026-12-03 23:13:31
+INFO: total bits = 2017.42, security level = 63.4557context m=45193 p=13457 d=7 nslots=6300  filter r=4  A=116  B=17  shift=0  setup=70.2s
+box B=17 |S_A|=1225 A-stable injective
+order-4 filter: c1=6729 n=306 degQ=305  roots of Q on the folded support=0
+coset: n=306 padded to n'=308 (d=7)
+coset: c=26 after 26 trials, 5.19s, IRREDUCIBLE, 1 F_p-factor(s), deg C=44, plain-check sign=1
+corrN0: found at trial 354, 32.99s, 2 F_p-factor(s), deg C=44, |supp g|=1, plain-check sign=1
+corrN : found at trial 81, 8.96s, 2 F_p-factor(s), deg C=44, |supp g|=10, plain-check sign=1
+corrA0: found at trial 116, 8.84s, k=43, deg a=4, 1 norm factor(s), |supp g|=1, plain-check sign=1
+corrA : found at trial 3, 3.09s, k=43, deg a=4, 1 norm factor(s), |supp g|=10, plain-check sign=1
+
+RESULT r=4 degEval=305 |S|=1225 d=7
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+WARNING: KS-noise-ratio = 9.98877 > 1
+WARNING: KS-noise-ratio = 5.19127 > 1
+RESULT     18    42.855      37       787 CORRECT  0
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+WARNING: KS-noise-ratio = 7.8766 > 1
+ORBIT       6    23.230      20       558 CORRECT  4
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+CORRN0      6    23.329      20       552 CORRECT  4
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+CORRN       6    27.603      26       552 CORRECT  4
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+CORRA0      6    23.661      21       584 CORRECT  4
+WARNING: KS-noise-ratio = 52.4275 > 1
+WARNING: KS-noise-ratio = 24.5677 > 1
+CORRA       6    28.062      27       584 CORRECT  4
+=== m16 done ===
+exit=0 (G1-80C-pass2)
+
+########## G1-128A-pass2 :: m=57521 p=8101 A=90 B=24 sup=box ordr=4 bits=1500 seed=2 :: 2026-12-03 23:20:33
+INFO: total bits = 2017.23, security level = 87.5693context m=57521 p=8101 d=8 nslots=7104  filter r=4  A=90  B=24  shift=0  setup=105.2s
+box B=24 |S_A|=2401 A-stable injective
+order-4 filter: c1=4051 n=600 degQ=599  roots of Q on the folded support=0
+coset: n=600 padded to n'=600 (d=8)
+coset: c=279 after 279 trials, 86.79s, IRREDUCIBLE, 1 F_p-factor(s), deg C=75, plain-check sign=1
+corrN0: found at trial 310, 95.47s, 1 F_p-factor(s), deg C=75, |supp g|=1, plain-check sign=1
+corrN : found at trial 929, 264.03s, 1 F_p-factor(s), deg C=75, |supp g|=11, plain-check sign=1
+corrA0: found at trial 117, 31.58s, k=74, deg a=7, 1 norm factor(s), |supp g|=1, plain-check sign=1
+corrA : found at trial 539, 107.91s, k=74, deg a=7, 1 norm factor(s), |supp g|=11, plain-check sign=1
+
+RESULT r=4 degEval=599 |S|=2401 d=8
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 1.24585 > 1
+WARNING: KS-noise-ratio = 1.12217 > 1
+WARNING: KS-noise-ratio = 1.02865 > 1
+WARNING: KS-noise-ratio = 6.46455 > 1
+WARNING: KS-noise-ratio = 5.30285 > 1
+RESULT     25    82.294      51      1019 CORRECT  0
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 9.25009 > 1
+ORBIT       9    32.069      23       578 CORRECT  3
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 9.48102 > 1
+CORRN0      9    32.256      23       577 CORRECT  3
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 9.91257 > 1
+WARNING: KS-noise-ratio = 75.5559 > 1
+CORRN       9    37.474      29       577 CORRECT  3
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 9.33396 > 1
+CORRA0      9    33.287      24       610 CORRECT  3
+WARNING: KS-noise-ratio = 52.3574 > 1
+WARNING: KS-noise-ratio = 1.61015 > 1
+WARNING: KS-noise-ratio = 8.62648 > 1
+WARNING: KS-noise-ratio = 75.5559 > 1
+CORRA       9    37.811      30       608 CORRECT  3
+=== m16 done ===
+exit=0 (G1-128A-pass2)
+
+########## G1-128B-pass2 :: m=54359 p=14401 A=120 B=24 sup=box ordr=4 bits=1500 seed=2 :: 2026-12-03 23:40:00
+INFO: total bits = 2016.79, security level = 77.4588context m=54359 p=14401 d=10 nslots=5148  filter r=4  A=120  B=24  shift=0  setup=90.1s
+box B=24 |S_A|=2401 A-stable injective
+order-4 filter: c1=7201 n=600 degQ=599  roots of Q on the folded support=0
+coset: n=600 padded to n'=600 (d=10)
+coset: c=221 after 221 trials, 73.08s, IRREDUCIBLE, 1 F_p-factor(s), deg C=60, plain-check sign=1
+corrN0: found at trial 55, 26.78s, 2 F_p-factor(s), deg C=60, |supp g|=1, plain-check sign=1
+corrN : found at trial 1295, 368.39s, 1 F_p-factor(s), deg C=60, |supp g|=11, plain-check sign=1
+corrA0: found at trial 248, 58.04s, k=59, deg a=9, 1 norm factor(s), |supp g|=1, plain-check sign=1
+corrA : found at trial 818, 160.28s, k=59, deg a=9, 2 norm factor(s), |supp g|=11, plain-check sign=1
+
+RESULT r=4 degEval=599 |S|=2401 d=10
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+WARNING: KS-noise-ratio = 100.414 > 1
+WARNING: KS-noise-ratio = 37.7557 > 1
+WARNING: KS-noise-ratio = 35.5664 > 1
+RESULT     25    76.532      51      1044 CORRECT  0
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+ORBIT       9    28.038      22       555 CORRECT  4
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+CORRN0      9    27.507      22       555 CORRECT  4
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+WARNING: KS-noise-ratio = 3.36949 > 1
+CORRN       9    33.309      28       555 CORRECT  4
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+CORRA0      9    30.464      23       587 CORRECT  4
+WARNING: KS-noise-ratio = 5.51609 > 1
+WARNING: KS-noise-ratio = 2.67043 > 1
+WARNING: KS-noise-ratio = 3.36949 > 1
+CORRA       9    35.287      29       587 CORRECT  4
+=== m16 done ===
+exit=0 (G1-128B-pass2)
+
+########## G1-128C-pass2 :: m=53983 p=2917 A=54 B=24 sup=box ordr=4 bits=1500 seed=2 :: 2026-12-03 23:59:45
+INFO: total bits = 2016.85, security level = 79.3638context m=53983 p=2917 d=4 nslots=13122  filter r=4  A=54  B=24  shift=0  setup=93.2s
+box B=24 |S_A|=2401 A-stable injective
+order-4 filter: c1=1459 n=600 degQ=599  roots of Q on the folded support=0
+coset: n=600 padded to n'=600 (d=4)
+coset: c=8 after 8 trials, 8.68s, RELAXED, 3 F_p-factor(s), deg C=150, plain-check sign=1
+corrN0: found at trial 64, 22.03s, 3 F_p-factor(s), deg C=150, |supp g|=1, plain-check sign=1
+corrN : found at trial 433, 122.30s, 3 F_p-factor(s), deg C=150, |supp g|=11, plain-check sign=1
+corrA0: found at trial 6, 5.23s, k=149, deg a=3, 2 norm factor(s), |supp g|=1, plain-check sign=1
+corrA : found at trial 3, 7.33s, k=149, deg a=3, 2 norm factor(s), |supp g|=11, plain-check sign=1
+
+RESULT r=4 degEval=599 |S|=2401 d=4
+ARM     kappa    time_s   mults  cap_used verify   autos
+WARNING: KS-noise-ratio = 28.1837 > 1
+RESULT     25    75.457      51       959 CORRECT  0
+WARNING: KS-noise-ratio = 38.9282 > 1
+ORBIT       9    42.880      30       759 CORRECT  2
+WARNING: KS-noise-ratio = 34.7596 > 1
+CORRN0      9    43.388      30       752 CORRECT  2
+WARNING: KS-noise-ratio = 29.4985 > 1
+WARNING: KS-noise-ratio = 29.3986 > 1
+CORRN       9    48.449      36       759 CORRECT  2
+WARNING: KS-noise-ratio = 47.8278 > 1
+CORRA0      9    43.518      31       782 CORRECT  2
+WARNING: KS-noise-ratio = 38.2791 > 1
+WARNING: KS-noise-ratio = 29.3986 > 1
+CORRA       9    50.235      37       788 CORRECT  2
+=== m16 done ===
+exit=0 (G1-128C-pass2)
+ALL DONE 2026-12-04 00:13:04

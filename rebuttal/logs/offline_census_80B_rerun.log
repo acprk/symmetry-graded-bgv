@@ -1,0 +1,5 @@
+########## 80-B      p=2521  d=18 h=12   (rerun 2026-12-01 after capping coset trials at p-1; supersedes the 80-B block of offline_census.log)
+p=2521 A=71 B=17 r=4 d=18: n=306, deg Q=305, n'=306, Pi_d(n')=0.00393
+(A) coset, relaxed criterion:      14/2520 norm forms, first at trial 77   deg C = 17   [35s]
+(B) correction, relaxed criterion: 31/6000 decompositions, first at trial 34   k = 16, deg a = 17, |supp g| = 10   [82s]
+(Z) correction, strict Def. 1:     0/6000

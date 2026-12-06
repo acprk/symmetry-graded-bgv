@@ -1,0 +1,4 @@
+h26_8101_r4: p=8101 A=90 B=24 region=box r=4 d=8: |S|=2401, n=600, deg Q=599, zeros of Q on the folded support=0
+   n'=600 deg C=75 Pi_d(n')=0.00303: norm forms 18 of 8100 (squarefree 18, irreducible 11); predicted 24.6; first c=85; longest run without one=1624; 540s
+   second pencil (d more pad roots):
+   n'=608 deg C=76 Pi_d(n')=0.00300: norm forms 24 of 8100 (squarefree 24, irreducible 13); predicted 24.3; first c=454; longest run without one=1162; 537s

@@ -1,0 +1,11 @@
+# scratch/hyp_cert_shift.py -- (H1)-(H4) of thm:monodromy for the shifted pencil at r = 2 (2026-12-03)
+
+$ hyp_cert_shift.py 8191 90 17 hex 2 2,7,14
+p=8191 A=90 B=17 region=hex u=2: n=459, deg(Q-u)=458, roots of Q-u on the folded support: 0
+ d=2   n'=460 delta=2: H1=True H2=True H3=True H4=True (deg Delta=917, required 917, squarefree=True, F_p-roots=0)
+ d=7   n'=462 delta=4: H1=True H2=True H3=True H4=True (deg Delta=919, required 919, squarefree=True, F_p-roots=0)
+ d=14  n'=462 delta=4: H1=True H2=True H3=True H4=True (deg Delta=919, required 919, squarefree=True, F_p-roots=0)
+
+$ hyp_cert_shift.py 65537 256 17 box 2 18
+p=65537 A=256 B=17 region=box u=2: n=612, deg(Q-u)=611, roots of Q-u on the folded support: 0
+ d=18  n'=612 delta=1: H1=True H2=True H3=True H4=True (deg Delta=1222, required 1222, squarefree=True, F_p-roots=1)

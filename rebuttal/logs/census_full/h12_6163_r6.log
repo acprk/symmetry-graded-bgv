@@ -1,0 +1,4 @@
+h12_6163_r6: p=6163 A=79 B=17 region=boxcl r=6 d=9: |S|=1837, n=306, deg Q=305, zeros of Q on the folded support=0
+   n'=306 deg C=34 Pi_d(n')=0.00510: norm forms 33 of 6162 (squarefree 33, irreducible 24); predicted 31.4; first c=570; longest run without one=570; 92s
+   second pencil (d more pad roots):
+   n'=315 deg C=35 Pi_d(n')=0.00497: norm forms 28 of 6162 (squarefree 28, irreducible 19); predicted 30.6; first c=137; longest run without one=869; 106s

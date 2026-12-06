@@ -1,0 +1,4 @@
+h12_2521_r4: p=2521 A=71 B=17 region=box r=4 d=18: |S|=1225, n=306, deg Q=305, zeros of Q on the folded support=0
+   n'=306 deg C=17 Pi_d(n')=0.00393: norm forms 14 of 2520 (squarefree 14, irreducible 13); predicted 9.9; first c=77; longest run without one=876; 45s
+   second pencil (d more pad roots):
+   n'=324 deg C=18 Pi_d(n')=0.00373: norm forms 16 of 2520 (squarefree 16, irreducible 13); predicted 9.4; first c=10; longest run without one=551; 45s

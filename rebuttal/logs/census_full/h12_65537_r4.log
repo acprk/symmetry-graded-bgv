@@ -1,0 +1,2 @@
+h12_65537_r4: p=65537 A=256 B=17 region=box r=4 d=18: |S|=1225, n=306, deg Q=305, zeros of Q on the folded support=0
+   n'=306 deg C=17 Pi_d(n')=0.00393: norm forms 264 of 65536 (squarefree 264, irreducible 224); predicted 257.8; first c=121; longest run without one=1731; 1363s

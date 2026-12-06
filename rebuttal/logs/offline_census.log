@@ -1,0 +1,37 @@
+########## set V     p=65537 d=18 h=12
+p=65537 A=256 B=17 r=4 d=18: n=306, deg Q=305, n'=306, Pi_d(n')=0.00393
+(A) coset, relaxed criterion:      16/6000 norm forms, first at trial 121   deg C = 17   [129s]
+(B) correction, relaxed criterion: 26/6000 decompositions, first at trial 155   k = 16, deg a = 17, |supp g| = 10   [138s]
+(Z) correction, strict Def. 1:     0/6000
+
+########## 80-B      p=2521  d=18 h=12
+p=2521 A=71 B=17 r=4 d=18: n=306, deg Q=305, n'=306, Pi_d(n')=0.00393
+(A) coset, relaxed criterion:      32/6000 norm forms, first at trial 77   deg C = 17   [88s]
+(B) correction, relaxed criterion: 31/6000 decompositions, first at trial 34   k = 16, deg a = 17, |supp g| = 10   [86s]
+(Z) correction, strict Def. 1:     0/6000
+
+########## 80-C      p=13457 d=7  h=12
+p=13457 A=116 B=17 r=4 d=7: n=306, deg Q=305, n'=308, Pi_d(n')=0.00595
+(A) coset, relaxed criterion:      35/6000 norm forms, first at trial 110   deg C = 44   [111s]
+(B) correction, relaxed criterion: 39/6000 decompositions, first at trial 45   k = 43, deg a = 4, |supp g| = 10   [107s]
+(Z) correction, strict Def. 1:     0/6000
+
+########## 128-A     p=8101  d=8  h=26
+p=8101 A=90 B=24 r=4 d=8: n=600, deg Q=599, n'=600, Pi_d(n')=0.00303
+(A) coset, relaxed criterion:      13/6000 norm forms, first at trial 85   deg C = 75   [405s]
+(B) correction, relaxed criterion: 24/6000 decompositions, first at trial 753   k = 74, deg a = 7, |supp g| = 11   [398s]
+(Z) correction, strict Def. 1:     0/6000
+
+########## 128-B     p=14401 d=10 h=26
+p=14401 A=120 B=24 r=4 d=10: n=600, deg Q=599, n'=600, Pi_d(n')=0.00264
+(A) coset, relaxed criterion:      18/6000 norm forms, first at trial 165   deg C = 60   [408s]
+(B) correction, relaxed criterion: 20/6000 decompositions, first at trial 323   k = 59, deg a = 9, |supp g| = 11   [424s]
+(Z) correction, strict Def. 1:     0/6000
+
+########## 128-C     p=2917  d=4  h=26
+p=2917 A=54 B=24 r=4 d=4: n=600, deg Q=599, n'=600, Pi_d(n')=0.00643
+(A) coset, relaxed criterion:      32/2916 norm forms, first at trial 55   deg C = 150   [176s]
+(B) correction, relaxed criterion: 46/6000 decompositions, first at trial 107   k = 149, deg a = 3, |supp g| = 11   [384s]
+(Z) correction, strict Def. 1:     0/6000
+
+ALL DONE
